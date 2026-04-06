@@ -1,0 +1,49 @@
+.maindiv {
+     display: flex;
+     background-color:paleturquoise;
+}
+
+.img1 {
+     height: 90px;
+     width: 130px;
+     border-radius: 80px;
+}
+
+.serch-section {
+     margin-left: 20px;
+     padding: 20px 30px;
+     border-radius: 20px;
+     border: 0.5px solid rgb(97, 97, 97);
+     width: 200px;
+     height: 20px;
+}
+
+.loginbtn {
+     padding: 5px 15px;
+     margin-left:400px;
+     font-size: 15px;
+     font-weight: 400;
+     border-radius: 50px;
+     border: 0.5px solid rgb(97, 97, 97);
+
+}
+
+.search {
+     margin-top: 35px;
+     margin-right: 50px;
+}
+
+.product{
+     margin-left: 200px;
+     font-size: 18px;
+     font-weight: 500;
+     text-decoration: none;
+}
+
+.cart{
+     color: black;
+     margin-left: 90px;
+     font-size: 18px;
+     font-weight: 500;
+
+}
