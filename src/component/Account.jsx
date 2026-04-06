@@ -1,4 +1,4 @@
-import "../style/account.css"
+
 export default function account() {
       return (
             <>
